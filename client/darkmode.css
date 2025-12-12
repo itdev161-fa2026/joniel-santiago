@@ -1,0 +1,56 @@
+/* default and dark mode color components */
+
+:root {
+    --dark-red: #460303;
+    --dark-green-text: #03320d;
+    --white:white;
+    --white-trans: rgba(255, 255, 255, 0.87);
+    --sliver: #e0e0e0;
+    --grey: #565555;
+    --black: rgb(0, 0, 0);
+    --black-shadow: rgba(0, 0, 0, 0.1);
+}
+
+.darkmode {
+    --darkblue:  #002948;
+    --darkblue-text: #002948;
+    --white: black;
+    --white-trans: rgba(0, 0, 0, 0.87);
+    --sliver: #565555;
+    --grey: #e0e0e0;
+    --black: white;
+    --black-shadow: rgba(255, 255, 255, 1);
+
+
+
+
+
+    --link-blue: rgb(32, 32, 152);
+    --link-hover: #11b8e7;
+    --error-red: #e10909;
+}
+#theme-switch {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--dark-red);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+}
+
+#theme-switch svg {
+    fill: var(--sliver);
+}
+
+#theme-switch svg:last-child {
+    display: none;
+}
+
+.darkmode #theme-switch svg:last-child {
+    display: block;
+}
